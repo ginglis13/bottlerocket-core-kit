@@ -45,6 +45,8 @@ Patch1002: 1002-transfer-service-fallback-to-credentials.toml-for-re.patch
 Patch1003: 1003-ctr-default-hosts-dir-to-etc-containerd-certs.d.patch
 # Patch to drop the 30s response header timeout on image pulls
 Patch1004: 1004-Revert-Add-ResponseHeaderTimeout-to-image-pull-HTTP-.patch
+# Patch to keep state directory traversable for user namespaces when a host-containerd shim creates it first
+Patch1005: 1005-shim-keep-the-default-state-directory-traversable.patch
 
 BuildRequires: git
 BuildRequires: %{_cross_os}glibc-devel
